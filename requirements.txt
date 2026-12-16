@@ -1,0 +1,12 @@
+# Python 3.14, Windows.  Install:  .venv\Scripts\python -m pip install -r requirements.txt
+# (setup.ps1 does this, and installs the R packages too)
+
+mediapipe==1.2.3                   # face and hand landmarks
+ultralytics==8.4.218               # YOLO26n: phone, drinking, eating, smoking, seatbelt
+torch==2.15.0                      # used by ultralytics
+torchvision==0.29.2
+numpy==2.5.5
+
+# mediapipe needs the contrib package and ultralytics the normal one: keep both on the same version
+opencv-python==5.1.0.95
+opencv-contrib-python==5.1.0.95

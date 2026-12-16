@@ -1,0 +1,33 @@
+# ---- Private: people, accounts, recorded sessions (created by the app on each computer) ----
+app/faces_images/
+data/*
+!data/raw/
+data/raw/*
+!data/raw/.gitkeep
+
+# ---- Private: the developer's own material ----
+private/
+own_dataset/
+video/
+outputs/
+*.pdf
+*.pptx
+
+# ---- Not needed to run the app: training tools, old models, old diagrams ----
+tools/
+models/best.pt
+models/yolo26n.pt
+/*.png
+
+# ---- Created automatically ----
+.venv/
+__pycache__/
+*.pyc
+.Rhistory
+.RData
+.Rproj.user/
+
+# ---- Editor, Office and tool files ----
+.vscode/
+.github/modernize/
+~$*
