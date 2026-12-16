@@ -155,3 +155,14 @@ models/              YOLO, YuNet and SFace models
 [Ultralytics YOLO](https://github.com/ultralytics/ultralytics) (AGPL-3.0, or a commercial license),
 [OpenCV](https://opencv.org/) with YuNet and SFace from
 [OpenCV Zoo](https://github.com/opencv/opencv_zoo), and [R Shiny](https://shiny.posit.co/).
+## License & Attribution
+
+Copyright © 2026 **Mariam Ashraf Abd El-moniem Taha**. All Rights Reserved.
+
+You are welcome to view, download, and use this project directly from this repository for **personal, educational, or non-commercial purposes** only, provided proper credit is given to **[Your Name]**.
+
+* **No Commercial Use:** Do not use this code for any commercial or revenue-generating purpose without prior written permission.
+* **No Modification:** Do not modify, adapt, or create derivative works from this code.
+* **No Redistribution:** Do not re-upload, copy, or distribute this code under your own name or on another platform.
+
+See the [`LICENSE`](./LICENSE) file for the full terms.
