@@ -159,7 +159,7 @@ models/              YOLO, YuNet and SFace models
 
 Copyright © 2026 **Mariam Ashraf Abd El-moniem Taha**. All Rights Reserved.
 
-You are welcome to view, download, and use this project directly from this repository for **personal, educational, or non-commercial purposes** only, provided proper credit is given to **[Your Name]**.
+You are welcome to view, download, and use this project directly from this repository for **personal, educational, or non-commercial purposes** only, provided proper credit is given to **Mariam Ashraf Taha**.
 
 * **No Commercial Use:** Do not use this code for any commercial or revenue-generating purpose without prior written permission.
 * **No Modification:** Do not modify, adapt, or create derivative works from this code.
